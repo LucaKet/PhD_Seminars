@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# Local private files
+people.txt
+first_email.txt
